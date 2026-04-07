@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Gabriel Rivera
 
-<!--
-**GabrielRivera-dev/GabrielRivera-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student | Future Full Stack Developer  
+🔥 Passionate about building web apps and improving my skills daily  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Python
+- HTML & CSS
+- JavaScript (learning)
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 🔹 Project 1 – Student Grade Calculator
+- Built with C++
+- Calculates averages and final grades
+- Uses conditionals and loops
+
+### 🔹 Project 2 – BMI Calculator App
+- Built with Dart
+- Calculates BMI and ideal weight range
+
+---
+
+## 📈 Goals
+- Become a Full Stack Developer  
+- Build real-world web applications  
+- Contribute to open source  
+
+---
+
+## 📫 Contact
+- Email: youremail@email.com
